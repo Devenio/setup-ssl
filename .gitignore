@@ -1,0 +1,8 @@
+# Let's Encrypt certificates and keys
+letsencrypt/
+*.pem
+*.key
+
+# Script-specific
+*.log
+
